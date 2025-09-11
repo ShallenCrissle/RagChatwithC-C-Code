@@ -6,17 +6,28 @@ A powerful Retrieval-Augmented Generation (RAG) assistant designed to answer nat
 
 ## 🚀 Features
 
-- 🔍 **Natural Language Code Querying**: Ask questions about C/C++ codebases (e.g., LPrint) in plain English.
-- 🧠 **Powerful LLMs**: Supports both **Gemini 1.5 Flash** and **Cohere Command R+** for response generation.
-- 🧩 **Precise Code Chunking**: Uses **Tree-sitter** and **Clang** for syntax-aware code parsing and chunking.
-- 🧬 **CodeBERT Embeddings**: Leverages pretrained **CodeBERT** with **mean pooling** for semantic vectorization of code.
-- 🧠 **ChromaDB Vector Store**: Fast and scalable retrieval using **ChromaDB**.
-- 📊 **Metric-Based Evaluation**: Compares LLM outputs using:
-  - **BERTScore**
-  - **BLEU**
-  - **ROUGE**
-- 🧪 **Side-by-Side Model Comparison**: Run test queries and compare Cohere vs Gemini answers with metrics + user feedback.
-- 💬 **Feedback Logging**: Stores user feedback and queries to a JSON file for analysis and retraining.
+
+🔍 Natural Language Code Querying: Ask plain English questions about complex C/C++ projects like LPrint.
+
+🧩 Syntax-Aware Chunking: Uses Tree-sitter and Clang AST parsers for accurate code structure parsing and function-level chunking.
+
+🧬 CodeBERT Embeddings: Leverages pretrained CodeBERT with mean pooling for semantic vectorization of code.
+
+🧠 ChromaDB Vector Store: Enables fast, scalable, and similarity-based retrieval.
+
+🧠 Powerful LLMs: Supports Gemini 1.5 Flash and Cohere Command R+ for high-quality response generation.
+
+📊 Metric-Based Evaluation: Built-in evaluation using:
+
+BERTScore (semantic similarity)
+
+BLEU (n-gram overlap)
+
+ROUGE (recall-based overlap)
+
+🧪 Side-by-Side Model Comparison: Test queries across both LLMs and compare outputs with metrics + user feedback.
+
+💬 Feedback Logging: Stores user feedback and queries in feedback_log.json for iterative improvements.
 
 ---
 
@@ -55,8 +66,8 @@ The tool allows you to:
 - Input a natural language query
 - View **side-by-side responses** from Gemini and Cohere
 - See scores from BERTScore, BLEU, and ROUGE
-- Submit feedback on which model you preferred
-All interactions and feedback are stored in:C:feedback_log.json
+- Submit feedback on which model you preferred  
+All interactions and feedback are stored in feedback_log.json
 
 ## To run:
 Backend: python -m backend.api or uvicorn backend.api:app --reload --host 127.0.0.1 --port 9000   
@@ -65,6 +76,7 @@ Frontend: streamlit run frontend/app.py
 ## 📷 Demo
 To watch the full Demo, Click on the gif  
 [![Demo](https://github.com/ShallenCrissle/RagChatwithCorCpp-Code/blob/main/assets/Demo.gif)](https://drive.google.com/file/d/1eqQWOv6JwpM81Eb-ieJfLJvnUiXIbLg9/view?usp=sharing)
+
 
 
 
